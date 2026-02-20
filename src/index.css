@@ -94,15 +94,15 @@ body { height: 100vh; width: 100vw; overflow: hidden; background: url('https://i
 /* Menubar */
 .menubar { height: 28px; background: var(--blur); backdrop-filter: blur(25px); -webkit-backdrop-filter: blur(25px); display: flex; justify-content: space-between; padding: 0 15px; font-size: 13.5px; font-weight: 500; z-index: 10000; box-shadow: 0 1px 2px rgba(0,0,0,0.1); position: relative; }
 .mb-grp { display: flex; align-items: center; gap: 15px; height: 100%; }
-.mb-itm { padding: 0 8px; border-radius: 4px; display: flex; align-items: center; height: 100%; cursor: default; position: relative; transition: background 0.1s; }
+.mb-itm { padding: 0 8px; border-radius: 4px; display: flex; align-items: center; justify-content: center; height: 100%; cursor: default; position: relative; transition: background 0.1s; line-height: 1.2; padding-bottom: 1px; }
 .mb-itm:hover { background: rgba(128,128,128,0.3); }
 .mb-bold { font-weight: 700; }
-.dropdown { position: absolute; top: 28px; left: 0; background: var(--menu); backdrop-filter: blur(30px); padding: 5px 0; border-radius: 6px; box-shadow: 0 5px 15px rgba(0,0,0,0.2), inset 0 0 0 0.5px rgba(255,255,255,0.3); border: 1px solid var(--w-border); min-width: 220px; display: none; z-index: 10001; }
+.dropdown { position: absolute; top: 26px; left: 0; background: var(--menu); backdrop-filter: blur(30px); padding: 6px 0; border-radius: 6px; box-shadow: 0 5px 15px rgba(0,0,0,0.2), inset 0 0 0 0.5px rgba(255,255,255,0.3); border: 1px solid var(--w-border); min-width: 220px; display: none; z-index: 10001; }
 .mb-itm:hover .dropdown { display: block; animation: dropAnim 0.15s ease-out; }
-@keyframes dropAnim { from { opacity: 0; transform: translateY(-5px); } to { opacity: 1; transform: translateY(0); } }
-.dd-itm { padding: 4px 15px; cursor: default; font-size: 13px; display: flex; justify-content: space-between; color: var(--txt); }
+@keyframes dropAnim { from { opacity: 0; transform: translateY(-3px); } to { opacity: 1; transform: translateY(0); } }
+.dd-itm { padding: 6px 15px; cursor: default; font-size: 13.5px; display: flex; justify-content: space-between; color: var(--txt); line-height: 1.2; }
 .dd-itm:hover { background: var(--sel); color: #fff; }
-.dd-div { height: 1px; background: var(--w-border); margin: 4px 0; }
+.dd-div { height: 1px; background: var(--w-border); margin: 6px 0; }
 
 /* Desktop Grid */
 .desktop { flex: 1; position: relative; z-index: 10; }

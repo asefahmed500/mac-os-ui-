@@ -43,12 +43,12 @@ export function Calculator() {
             defaultX={300}
             defaultY={130}
             headerStyle={{ background: '#222', border: 'none', height: '30px' }}
-            bodyStyle={{ display: 'block', height: '100%' }}
+            bodyStyle={{ display: 'flex', flexDirection: 'column', height: '100%' }}
         >
             <div style={{ fontSize: '45px', fontWeight: 300, textAlign: 'right', padding: '5px 15px 10px 15px', background: '#222', color: '#fff' }}>
                 {display}
             </div>
-            <div className="calc-grid">
+            <div className="calc-grid" style={{ flex: 1, display: 'grid', gridTemplateColumns: 'repeat(4, 1fr)', gridTemplateRows: 'repeat(5, 1fr)' }}>
                 {layout.map((btn) => {
                     const isOp = ['/', '*', '-', '+', '='].includes(btn);
                     const isTop = ['AC', '+/-', '%'].includes(btn);
